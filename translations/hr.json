@@ -1,0 +1,160 @@
+{
+    "languageLabel": "Jezik",
+    "installExtension": "Instaliraj proširenje",
+    "badge": "🚀 Vodič za brzi početak",
+    "heroTitle": "Jednostavno preuzmite privatne medije s Telegrama",
+    "heroDescription": "Slijedite ove jednostavne korake kako biste koristili Ultimate Telegram Media Downloader za preuzimanje fotografija, videozapisa, datoteka, glasovnih poruka i još mnogo toga iz privatnih i javnih Telegram grupa i kanala na Web K",
+    "getStarted": "Započnite",
+    "exploreFeatures": "Istražite značajke",
+    "howItWorks": "KAKO FUNKCIONIRA",
+    "stepsTitle": "Započnite u nekoliko jednostavnih koraka",
+    "stepsDescription": "Slijedite numerirane upute i oznake na svakoj snimci zaslona.",
+    "featuresEyebrow": "ZNAČAJKE",
+    "featuresTitle": "Sve što vam je potrebno za preuzimanje Telegram medija",
+    "helpEyebrow": "TREBATE POMOĆ?",
+    "helpTitle": "Nešto ne radi?",
+    "helpDescription": "Pogledajte FAQ ili kontaktirajte podršku i pomoći ćemo vam da sve proradi.",
+    "faq": "FAQ",
+    "contactSupport": "Kontaktirajte podršku",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "Pravila privatnosti",
+    "support": "Podrška",
+    "meta": "Saznajte kako koristiti Ultimate Telegram Media Downloader za preuzimanje fotografija, videozapisa, datoteka i još mnogo toga s Telegram Weba.",
+    "title": "Ultimate Telegram Media Downloader - Kako koristiti",
+    "steps": [
+        [
+            "Posjetite Telegram Web",
+            "Otvorite Telegram Web na web.telegram.org/k/ i prijavite se na svoj Telegram račun.",
+            "images/1.png",
+            "1. korak: Posjetite Telegram Web"
+        ],
+        [
+            "Prikvačite proširenje",
+            "Kliknite ikonu Proširenja u Chromeu, pronađite Ultimate Telegram Media Downloader i kliknite ikonu pribadače kako bi vam proširenje bilo lako dostupno.",
+            "images/2.png",
+            "2. korak: Prikvačite proširenje"
+        ],
+        [
+            "Otvorite kanal",
+            "Otvorite bilo koji privatni ili javni Telegram kanal koji sadrži medije koje želite preuzeti.",
+            "images/3.png",
+            "3. korak: Otvorite privatni ili javni kanal"
+        ],
+        [
+            "Otvorite downloader",
+            "Kliknite gumb Ultimate Telegram Downloader na alatnoj traci Telegram Weba kako biste otvorili downloader.",
+            "images/4.png",
+            "4. korak: Otvorite downloader"
+        ],
+        [
+            "Odaberite što želite skenirati",
+            "Na kartici Scanner kliknite padajući izbornik vrste medija kako biste odabrali što želite pronaći.",
+            "images/5.png",
+            "5. korak: Odaberite što želite preuzeti"
+        ],
+        [
+            "Odaberite vrstu medija",
+            "Odaberite opciju iz padajućeg izbornika. Mediji uključuju fotografije i videozapise, dok su Datoteke i Priče dostupne kao zasebne opcije.",
+            "images/6.png",
+            "6. korak: Odaberite vrstu medija"
+        ],
+        [
+            "Pokrenite skeniranje",
+            "Kliknite Scan for files kako biste započeli pronalaženje odabranih stavki u kanalu.",
+            "images/7.png",
+            "7. korak: Pokrenite skeniranje"
+        ],
+        [
+            "Pokrenite besplatnu probnu verziju",
+            "Prije preuzimanja morate se registrirati i pokrenuti besplatnu probnu verziju. Probna verzija prikazana ovdje omogućuje do 10 preuzimanja tijekom 1 dana.",
+            "images/8.png",
+            "8. korak: Pokrenite besplatnu probnu verziju"
+        ],
+        [
+            "Otvorite pristup računu",
+            "Kliknite ikonu korisnika na vrhu downloadera kako biste otvorili zaslon za pristup računu.",
+            "images/9.png",
+            "9. korak: Kliknite ikonu korisnika"
+        ],
+        [
+            "Kliknite Start free trial",
+            "Na zaslonu Account access kliknite Start free trial kako biste započeli registraciju.",
+            "images/10.png",
+            "10. korak: Pokrenite besplatnu probnu verziju"
+        ],
+        [
+            "Unesite svoju e-mail adresu",
+            "Unesite e-mail adresu kojoj imate pristup, a zatim kliknite Start trial.",
+            "images/11.png",
+            "11. korak: Unesite e-mail i pokrenite probnu verziju"
+        ],
+        [
+            "Provjerite ulaznu poštu",
+            "Na e-mail adresu koju ste unijeli bit će poslana poruka za potvrdu. Otvorite ulaznu poštu i pronađite je.",
+            "images/12.png",
+            "12. korak: Provjerite svoju e-mail poštu"
+        ],
+        [
+            "Otvorite e-mail za potvrdu",
+            "Pronađite e-mail za potvrdu probne verzije od pošiljatelja Extension Trial i otvorite ga.",
+            "images/13.png",
+            "13. korak: Otvorite e-mail za potvrdu"
+        ],
+        [
+            "Potvrdite svoju e-mail adresu",
+            "Kliknite gumb Confirm email u poruci kako biste aktivirali svoju besplatnu probnu verziju.",
+            "images/14.png",
+            "14. korak: Potvrdite svoju e-mail adresu"
+        ],
+        [
+            "Probna verzija je potvrđena",
+            "Kada stranica za potvrdu prikaže da je vaša besplatna probna verzija aktivna, možete nastaviti.",
+            "images/15.png",
+            "15. korak: Besplatna probna verzija potvrđena"
+        ],
+        [
+            "Vratite se u downloader",
+            "Vratite se na karticu Telegram Web. Vaš račun je sada kreiran, a probna verzija je aktivna.",
+            "images/16.png",
+            "16. korak: Vratite se na Telegram Web"
+        ],
+        [
+            "Odaberite datoteke i preuzmite ih",
+            "Odaberite datoteke koje želite spremiti, a zatim kliknite gumb Download kako biste započeli njihovo preuzimanje.",
+            "images/17.png",
+            "17. korak: Odaberite datoteke i pokrenite preuzimanje"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "Grupno preuzimanje",
+            "Preuzmite više medijskih datoteka s Telegrama odjednom."
+        ],
+        [
+            "⏸️",
+            "Pauziranje i nastavak",
+            "Pauzirajte aktivna preuzimanja i nastavite ih kasnije."
+        ],
+        [
+            "📁",
+            "Organizacija po mjesecima",
+            "Organizirajte preuzete medije u mape prema mjesecima."
+        ],
+        [
+            "🎥",
+            "Više vrsta medija",
+            "Preuzimajte videozapise, fotografije, datoteke, audiozapise i glasovne poruke."
+        ],
+        [
+            "📊",
+            "Praćenje napretka",
+            "Pratite napredak svojih preuzimanja dok se odvijaju."
+        ],
+        [
+            "🔄",
+            "Ponovni pokušaj neuspjelih preuzimanja",
+            "Brzo ponovno pokrenite pojedinačna preuzimanja kod kojih je došlo do pogreške."
+        ]
+    ]
+}

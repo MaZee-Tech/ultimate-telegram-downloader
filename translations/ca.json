@@ -1,0 +1,160 @@
+{
+    "languageLabel": "Idioma",
+    "installExtension": "Instal·la l'extensió",
+    "badge": "🚀 Guia d'inici ràpid",
+    "heroTitle": "Descarrega contingut multimèdia privat de Telegram fàcilment",
+    "heroDescription": "Segueix aquests senzills passos per utilitzar Ultimate Telegram Media Downloader i descarregar fotos, vídeos, fitxers, missatges de veu i molt més de grups i canals de Telegram privats i públics a Web K.",
+    "getStarted": "Comença",
+    "exploreFeatures": "Explora les funcions",
+    "howItWorks": "COM FUNCIONA",
+    "stepsTitle": "Comença amb uns quants passos senzills",
+    "stepsDescription": "Segueix els números dels passos i les indicacions que apareixen a cada captura de pantalla.",
+    "featuresEyebrow": "FUNCIONS",
+    "featuresTitle": "Tot el que necessites per descarregar contingut multimèdia de Telegram",
+    "helpEyebrow": "NECESSITES AJUDA?",
+    "helpTitle": "Alguna cosa no funciona?",
+    "helpDescription": "Consulta les preguntes freqüents o posa't en contacte amb el servei d'assistència i t'ajudarem a fer que tot funcioni correctament.",
+    "faq": "Preguntes freqüents",
+    "contactSupport": "Contacta amb l'assistència",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "Política de privacitat",
+    "support": "Assistència",
+    "meta": "Aprèn a utilitzar Ultimate Telegram Media Downloader per descarregar fotos, vídeos, fitxers i molt més de Telegram Web.",
+    "title": "Ultimate Telegram Media Downloader - Com utilitzar-lo",
+    "steps": [
+        [
+            "Visita Telegram Web",
+            "Obre Telegram Web i inicia sessió al teu compte.",
+            "images/1.png",
+            "Pas 1: Visita Telegram Web"
+        ],
+        [
+            "Instal·la l'extensió",
+            "Instal·la l'extensió Ultimate Telegram Media Downloader des de Chrome Web Store.",
+            "images/2.png",
+            "Pas 2: Instal·la l'extensió"
+        ],
+        [
+            "Obre un canal",
+            "Obre un canal de Telegram privat o públic.",
+            "images/3.png",
+            "Pas 3: Obre un canal"
+        ],
+        [
+            "Obre l'extensió",
+            "Fes clic a la icona d'Ultimate Telegram Media Downloader a la barra d'eines del navegador.",
+            "images/4.png",
+            "Pas 4: Obre l'extensió"
+        ],
+        [
+            "Troba el contingut multimèdia",
+            "Selecciona el xat o canal que conté les fotos, vídeos, fitxers o altres continguts multimèdia que vols descarregar.",
+            "images/5.png",
+            "Pas 5: Troba el contingut multimèdia"
+        ],
+        [
+            "Obre el tauler de descàrregues",
+            "Obre el tauler de descàrregues que mostra l'extensió i consulta el contingut multimèdia disponible.",
+            "images/6.png",
+            "Pas 6: Obre el tauler de descàrregues"
+        ],
+        [
+            "Selecciona els fitxers",
+            "Selecciona els continguts multimèdia que vols descarregar o selecciona tots els fitxers disponibles.",
+            "images/7.png",
+            "Pas 7: Selecciona els fitxers"
+        ],
+        [
+            "Inicia la prova gratuïta",
+            "Inicia la prova gratuïta per obtenir fins a 10 descàrregues durant 1 dia.",
+            "images/8.png",
+            "Pas 8: Inicia la prova gratuïta"
+        ],
+        [
+            "Fes clic a la icona d'usuari",
+            "Fes clic a la icona d'usuari per veure les opcions del compte i de la prova.",
+            "images/9.png",
+            "Pas 9: Fes clic a la icona d'usuari"
+        ],
+        [
+            "Inicia la prova gratuïta",
+            "Fes clic a «Start free trial» per iniciar la prova gratuïta.",
+            "images/10.png",
+            "Pas 10: Inicia la prova gratuïta"
+        ],
+        [
+            "Introdueix el teu correu electrònic",
+            "Introdueix la teva adreça de correu electrònic per continuar amb el registre de la prova.",
+            "images/11.png",
+            "Pas 11: Introdueix el teu correu electrònic"
+        ],
+        [
+            "Comprova la safata d'entrada",
+            "Obre la safata d'entrada del teu correu electrònic i busca el missatge de confirmació de l'extensió.",
+            "images/12.png",
+            "Pas 12: Comprova la safata d'entrada"
+        ],
+        [
+            "Obre el correu de confirmació",
+            "Obre el correu de confirmació enviat per Extension Trial.",
+            "images/13.png",
+            "Pas 13: Obre el correu de confirmació"
+        ],
+        [
+            "Confirma el correu electrònic",
+            "Fes clic a «Confirm email» per verificar la teva adreça de correu electrònic.",
+            "images/14.png",
+            "Pas 14: Confirma el correu electrònic"
+        ],
+        [
+            "Activa la prova",
+            "Després de confirmar el correu electrònic, comprova que la teva prova gratuïta estigui activa.",
+            "images/15.png",
+            "Pas 15: Activa la prova"
+        ],
+        [
+            "Torna a Telegram",
+            "Torna a Telegram Web i obre el xat o canal del qual vols descarregar contingut.",
+            "images/16.png",
+            "Pas 16: Torna a Telegram"
+        ],
+        [
+            "Selecciona i descarrega els fitxers",
+            "Selecciona els fitxers que vols descarregar i fes clic al botó de descàrrega.",
+            "images/17.png",
+            "Pas 17: Selecciona i descarrega els fitxers"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "Descàrregues massives",
+            "Descarrega diversos fitxers multimèdia de Telegram alhora."
+        ],
+        [
+            "⏸️",
+            "Pausa i reprèn",
+            "Posa en pausa les descàrregues actives i continua-les més tard."
+        ],
+        [
+            "📁",
+            "Organitza per mes",
+            "Mantén els continguts multimèdia descarregats organitzats en carpetes mensuals."
+        ],
+        [
+            "🎥",
+            "Diversos tipus de contingut multimèdia",
+            "Descarrega vídeos, fotos, fitxers, àudio i missatges de veu."
+        ],
+        [
+            "📊",
+            "Seguiment del progrés",
+            "Consulta el progrés de les descàrregues mentre es realitzen."
+        ],
+        [
+            "🔄",
+            "Torna a provar les descàrregues fallides",
+            "Torna a provar ràpidament les descàrregues individuals que han trobat un error."
+        ]
+    ]
+}

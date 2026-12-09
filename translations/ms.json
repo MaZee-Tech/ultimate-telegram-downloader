@@ -1,0 +1,160 @@
+{
+    "languageLabel": "Bahasa",
+    "installExtension": "Pasang Sambungan",
+    "badge": "🚀 Panduan Mula Pantas",
+    "heroTitle": "Muat turun media Telegram peribadi dengan mudah",
+    "heroDescription": "Ikuti langkah mudah ini untuk menggunakan Ultimate Telegram Media Downloader bagi memuat turun foto, video, fail, mesej suara dan banyak lagi daripada kumpulan dan saluran Telegram peribadi serta awam di Telegram Web K",
+    "getStarted": "Mulakan",
+    "exploreFeatures": "Terokai Ciri",
+    "howItWorks": "CARA IA BERFUNGSI",
+    "stepsTitle": "Mulakan dengan beberapa langkah mudah",
+    "stepsDescription": "Ikuti arahan bernombor dan penanda pada setiap tangkapan skrin.",
+    "featuresEyebrow": "CIRI-CIRI",
+    "featuresTitle": "Semua yang anda perlukan untuk memuat turun media Telegram",
+    "helpEyebrow": "PERLUKAN BANTUAN?",
+    "helpTitle": "Ada sesuatu yang tidak berfungsi?",
+    "helpDescription": "Semak Soalan Lazim atau hubungi sokongan dan kami akan membantu anda menyelesaikan masalah.",
+    "faq": "Soalan Lazim",
+    "contactSupport": "Hubungi Sokongan",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "Dasar Privasi",
+    "support": "Sokongan",
+    "meta": "Ketahui cara menggunakan Ultimate Telegram Media Downloader untuk memuat turun foto, video, fail dan banyak lagi daripada Telegram Web.",
+    "title": "Ultimate Telegram Media Downloader - Cara Menggunakannya",
+    "steps": [
+        [
+            "Lawati Telegram Web",
+            "Buka Telegram Web di web.telegram.org/k/ dan log masuk ke akaun Telegram anda.",
+            "images/1.png",
+            "Langkah 1: Lawati Telegram Web"
+        ],
+        [
+            "Pin sambungan",
+            "Klik ikon Sambungan di Chrome, cari Ultimate Telegram Media Downloader dan klik ikon pin supaya mudah diakses.",
+            "images/2.png",
+            "Langkah 2: Pin sambungan"
+        ],
+        [
+            "Buka saluran",
+            "Buka mana-mana saluran Telegram peribadi atau awam yang mengandungi media yang ingin anda muat turun.",
+            "images/3.png",
+            "Langkah 3: Buka saluran peribadi atau awam"
+        ],
+        [
+            "Buka pemuat turun",
+            "Klik butang Ultimate Telegram Downloader dalam bar alat Telegram Web untuk membuka pemuat turun.",
+            "images/4.png",
+            "Langkah 4: Buka pemuat turun"
+        ],
+        [
+            "Pilih perkara yang ingin diimbas",
+            "Dalam tab Scanner, klik menu lungsur jenis media untuk memilih perkara yang ingin anda cari.",
+            "images/5.png",
+            "Langkah 5: Pilih perkara yang ingin dimuat turun"
+        ],
+        [
+            "Pilih jenis media",
+            "Pilih pilihan daripada menu lungsur. Media termasuk foto dan video, manakala Fail dan Stories tersedia sebagai pilihan berasingan.",
+            "images/6.png",
+            "Langkah 6: Pilih jenis media"
+        ],
+        [
+            "Mulakan imbasan",
+            "Klik Scan for files untuk mula mencari item yang dipilih dalam saluran.",
+            "images/7.png",
+            "Langkah 7: Mulakan imbasan"
+        ],
+        [
+            "Mulakan percubaan percuma anda",
+            "Sebelum memuat turun, anda perlu mendaftar dan memulakan percubaan percuma. Percubaan yang ditunjukkan di sini membolehkan sehingga 10 muat turun selama 1 hari.",
+            "images/8.png",
+            "Langkah 8: Mulakan percubaan percuma"
+        ],
+        [
+            "Buka akses akaun",
+            "Klik ikon pengguna di bahagian atas pemuat turun untuk membuka skrin akses akaun.",
+            "images/9.png",
+            "Langkah 9: Klik ikon pengguna"
+        ],
+        [
+            "Klik Start free trial",
+            "Pada skrin Account access, klik Start free trial untuk memulakan pendaftaran.",
+            "images/10.png",
+            "Langkah 10: Mulakan percubaan percuma"
+        ],
+        [
+            "Masukkan e-mel anda",
+            "Masukkan alamat e-mel yang boleh anda akses, kemudian klik Start trial.",
+            "images/11.png",
+            "Langkah 11: Masukkan e-mel dan mulakan percubaan"
+        ],
+        [
+            "Semak peti masuk anda",
+            "E-mel pengesahan akan dihantar ke alamat e-mel yang anda masukkan. Buka peti masuk e-mel anda dan cari e-mel tersebut.",
+            "images/12.png",
+            "Langkah 12: Semak peti masuk e-mel anda"
+        ],
+        [
+            "Buka e-mel pengesahan",
+            "Cari e-mel pengesahan percubaan daripada Extension Trial dan bukanya.",
+            "images/13.png",
+            "Langkah 13: Buka e-mel pengesahan"
+        ],
+        [
+            "Sahkan e-mel anda",
+            "Klik butang Confirm email dalam mesej tersebut untuk mengaktifkan percubaan percuma anda.",
+            "images/14.png",
+            "Langkah 14: Sahkan e-mel anda"
+        ],
+        [
+            "Percubaan disahkan",
+            "Setelah halaman pengesahan menunjukkan bahawa percubaan percuma anda aktif, anda boleh meneruskan.",
+            "images/15.png",
+            "Langkah 15: Percubaan percuma disahkan"
+        ],
+        [
+            "Kembali ke pemuat turun",
+            "Kembali ke tab Telegram Web. Akaun anda kini telah dibuat dan percubaan anda telah aktif.",
+            "images/16.png",
+            "Langkah 16: Kembali ke Telegram Web"
+        ],
+        [
+            "Pilih fail dan muat turun",
+            "Pilih fail yang ingin anda simpan, kemudian klik butang Download untuk memulakan muat turun.",
+            "images/17.png",
+            "Langkah 17: Pilih fail dan mulakan muat turun"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "Muat turun secara pukal",
+            "Muat turun berbilang fail media Telegram pada masa yang sama."
+        ],
+        [
+            "⏸️",
+            "Jeda dan sambung semula",
+            "Jeda muat turun yang sedang berjalan dan sambung semula kemudian."
+        ],
+        [
+            "📁",
+            "Susun mengikut bulan",
+            "Pastikan media yang dimuat turun tersusun dalam folder mengikut bulan."
+        ],
+        [
+            "🎥",
+            "Pelbagai jenis media",
+            "Muat turun video, foto, fail, audio dan mesej suara."
+        ],
+        [
+            "📊",
+            "Jejak kemajuan",
+            "Lihat kemajuan muat turun anda semasa ia berlangsung."
+        ],
+        [
+            "🔄",
+            "Cuba semula muat turun yang gagal",
+            "Cuba semula dengan cepat muat turun individu yang mengalami ralat."
+        ]
+    ]
+}

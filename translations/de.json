@@ -1,0 +1,160 @@
+{
+    "languageLabel": "Sprache",
+    "installExtension": "Erweiterung installieren",
+    "badge": "🚀 Schnellstartanleitung",
+    "heroTitle": "Private Telegram-Medien ganz einfach herunterladen",
+    "heroDescription": "Folge diesen einfachen Schritten, um Ultimate Telegram Media Downloader zu verwenden und Fotos, Videos, Dateien, Sprachnachrichten und mehr aus privaten und öffentlichen Telegram-Gruppen und -Kanälen auf Telegram Web K herunterzuladen.",
+    "getStarted": "Loslegen",
+    "exploreFeatures": "Funktionen entdecken",
+    "howItWorks": "SO FUNKTIONIERT ES",
+    "stepsTitle": "In wenigen einfachen Schritten loslegen",
+    "stepsDescription": "Folge den nummerierten Anweisungen und den Markierungen in jedem Screenshot.",
+    "featuresEyebrow": "FUNKTIONEN",
+    "featuresTitle": "Alles, was du zum Herunterladen von Telegram-Medien benötigst",
+    "helpEyebrow": "BRAUCHST DU HILFE?",
+    "helpTitle": "Funktioniert etwas nicht?",
+    "helpDescription": "Sieh dir die FAQ an oder kontaktiere den Support. Wir helfen dir dabei, alles wieder zum Laufen zu bringen.",
+    "faq": "FAQ",
+    "contactSupport": "Support kontaktieren",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "Datenschutzerklärung",
+    "support": "Support",
+    "meta": "Erfahre, wie du Ultimate Telegram Media Downloader verwendest, um Fotos, Videos, Dateien und mehr aus Telegram Web herunterzuladen.",
+    "title": "Ultimate Telegram Media Downloader - Anleitung",
+    "steps": [
+        [
+            "Telegram Web besuchen",
+            "Öffne Telegram Web unter web.telegram.org/k/ und melde dich bei deinem Telegram-Konto an.",
+            "images/1.png",
+            "Schritt 1: Telegram Web besuchen"
+        ],
+        [
+            "Erweiterung anpinnen",
+            "Klicke in Chrome auf das Erweiterungssymbol, suche Ultimate Telegram Media Downloader und klicke auf das Stecknadelsymbol, damit du die Erweiterung einfach aufrufen kannst.",
+            "images/2.png",
+            "Schritt 2: Erweiterung anpinnen"
+        ],
+        [
+            "Einen Kanal öffnen",
+            "Öffne einen privaten oder öffentlichen Telegram-Kanal, der die Medien enthält, die du herunterladen möchtest.",
+            "images/3.png",
+            "Schritt 3: Privaten oder öffentlichen Kanal öffnen"
+        ],
+        [
+            "Downloader öffnen",
+            "Klicke in der Symbolleiste von Telegram Web auf die Schaltfläche Ultimate Telegram Downloader, um den Downloader zu öffnen.",
+            "images/4.png",
+            "Schritt 4: Downloader öffnen"
+        ],
+        [
+            "Auswählen, was gescannt werden soll",
+            "Klicke im Tab Scanner auf das Dropdown-Menü für Medientypen, um auszuwählen, wonach du suchen möchtest.",
+            "images/5.png",
+            "Schritt 5: Auswählen, was heruntergeladen werden soll"
+        ],
+        [
+            "Medientyp auswählen",
+            "Wähle eine Option aus dem Dropdown-Menü. Medien umfassen Fotos und Videos, während Dateien und Stories als separate Optionen verfügbar sind.",
+            "images/6.png",
+            "Schritt 6: Medientyp auswählen"
+        ],
+        [
+            "Scan starten",
+            "Klicke auf Scan for files, um nach den ausgewählten Elementen im Kanal zu suchen.",
+            "images/7.png",
+            "Schritt 7: Scan starten"
+        ],
+        [
+            "Kostenlose Testversion starten",
+            "Vor dem Herunterladen musst du dich registrieren und die kostenlose Testversion starten. Die hier gezeigte Testversion ermöglicht bis zu 10 Downloads für 1 Tag.",
+            "images/8.png",
+            "Schritt 8: Kostenlose Testversion starten"
+        ],
+        [
+            "Kontozugriff öffnen",
+            "Klicke oben im Downloader auf das Benutzersymbol, um den Bildschirm für den Kontozugriff zu öffnen.",
+            "images/9.png",
+            "Schritt 9: Auf das Benutzersymbol klicken"
+        ],
+        [
+            "Auf Start free trial klicken",
+            "Klicke auf dem Bildschirm Account access auf Start free trial, um die Registrierung zu beginnen.",
+            "images/10.png",
+            "Schritt 10: Kostenlose Testversion starten"
+        ],
+        [
+            "E-Mail-Adresse eingeben",
+            "Gib eine E-Mail-Adresse ein, auf die du zugreifen kannst, und klicke anschließend auf Start trial.",
+            "images/11.png",
+            "Schritt 11: E-Mail-Adresse eingeben und Testversion starten"
+        ],
+        [
+            "Posteingang überprüfen",
+            "Eine Bestätigungs-E-Mail wird an die eingegebene E-Mail-Adresse gesendet. Öffne deinen Posteingang und suche danach.",
+            "images/12.png",
+            "Schritt 12: E-Mail-Posteingang überprüfen"
+        ],
+        [
+            "Bestätigungs-E-Mail öffnen",
+            "Suche die Bestätigungs-E-Mail für die Testversion von Extension Trial und öffne sie.",
+            "images/13.png",
+            "Schritt 13: Bestätigungs-E-Mail öffnen"
+        ],
+        [
+            "E-Mail bestätigen",
+            "Klicke in der Nachricht auf die Schaltfläche Confirm email, um deine kostenlose Testversion zu aktivieren.",
+            "images/14.png",
+            "Schritt 14: E-Mail-Adresse bestätigen"
+        ],
+        [
+            "Testversion bestätigt",
+            "Sobald auf der Bestätigungsseite angezeigt wird, dass deine kostenlose Testversion aktiv ist, kannst du fortfahren.",
+            "images/15.png",
+            "Schritt 15: Kostenlose Testversion bestätigt"
+        ],
+        [
+            "Zum Downloader zurückkehren",
+            "Kehre zum Tab mit Telegram Web zurück. Dein Konto wurde nun erstellt und deine Testversion ist aktiv.",
+            "images/16.png",
+            "Schritt 16: Zu Telegram Web zurückkehren"
+        ],
+        [
+            "Dateien auswählen und herunterladen",
+            "Wähle die Dateien aus, die du speichern möchtest, und klicke anschließend auf die Schaltfläche Download, um den Download zu starten.",
+            "images/17.png",
+            "Schritt 17: Dateien auswählen und Download starten"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "Massendownloads",
+            "Lade mehrere Telegram-Mediendateien gleichzeitig herunter."
+        ],
+        [
+            "⏸️",
+            "Pausieren und fortsetzen",
+            "Pausiere aktive Downloads und setze sie später fort."
+        ],
+        [
+            "📁",
+            "Nach Monat organisieren",
+            "Halte heruntergeladene Medien in monatlichen Ordnern organisiert."
+        ],
+        [
+            "🎥",
+            "Mehrere Medientypen",
+            "Lade Videos, Fotos, Dateien, Audiodateien und Sprachnachrichten herunter."
+        ],
+        [
+            "📊",
+            "Fortschrittsanzeige",
+            "Verfolge den Fortschritt deiner Downloads während des Downloads."
+        ],
+        [
+            "🔄",
+            "Fehlgeschlagene Downloads wiederholen",
+            "Wiederhole einzelne Downloads, bei denen ein Fehler aufgetreten ist."
+        ]
+    ]
+}

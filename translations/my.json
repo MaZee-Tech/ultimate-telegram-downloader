@@ -1,0 +1,160 @@
+{
+    "languageLabel": "ဘာသာစကား",
+    "installExtension": "Extension ကို ထည့်သွင်းပါ",
+    "badge": "🚀 အမြန်စတင်ရန် လမ်းညွှန်",
+    "heroTitle": "Telegram Private Media များကို လွယ်ကူစွာ ဒေါင်းလုဒ်လုပ်ပါ",
+    "heroDescription": "Web K ရှိ Private နှင့် Public Telegram group များနှင့် channel များမှ ဓာတ်ပုံများ၊ ဗီဒီယိုများ၊ ဖိုင်များ၊ voice message များနှင့် အခြား media များကို ဒေါင်းလုဒ်လုပ်ရန် Ultimate Telegram Media Downloader ကို အသုံးပြုနိုင်ရန် ဤလွယ်ကူသောအဆင့်များကို လိုက်နာပါ။",
+    "getStarted": "စတင်ပါ",
+    "exploreFeatures": "လုပ်ဆောင်ချက်များကို ကြည့်ရှုပါ",
+    "howItWorks": "ဘယ်လိုအလုပ်လုပ်သလဲ",
+    "stepsTitle": "လွယ်ကူသောအဆင့်အနည်းငယ်ဖြင့် စတင်ပါ",
+    "stepsDescription": "Screenshot တစ်ခုချင်းစီတွင် ပြထားသော အဆင့်နံပါတ်များနှင့် အမှတ်အသားများကို လိုက်နာပါ။",
+    "featuresEyebrow": "လုပ်ဆောင်ချက်များ",
+    "featuresTitle": "Telegram media များကို ဒေါင်းလုဒ်လုပ်ရန် လိုအပ်သမျှ",
+    "helpEyebrow": "အကူအညီလိုပါသလား?",
+    "helpTitle": "တစ်ခုခု အလုပ်မလုပ်ဘူးလား?",
+    "helpDescription": "FAQ ကို ကြည့်ရှုပါ သို့မဟုတ် Support သို့ ဆက်သွယ်ပါ။ အရာအားလုံး အဆင်ပြေစွာ အလုပ်လုပ်နိုင်ရန် ကျွန်ုပ်တို့က ကူညီပေးပါမည်။",
+    "faq": "FAQ",
+    "contactSupport": "Support သို့ ဆက်သွယ်ပါ",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "ကိုယ်ရေးအချက်အလက် မူဝါဒ",
+    "support": "Support",
+    "meta": "Telegram Web မှ ဓာတ်ပုံများ၊ ဗီဒီယိုများ၊ ဖိုင်များနှင့် အခြား media များကို ဒေါင်းလုဒ်လုပ်ရန် Ultimate Telegram Media Downloader ကို အသုံးပြုပုံကို လေ့လာပါ။",
+    "title": "Ultimate Telegram Media Downloader - အသုံးပြုပုံ",
+    "steps": [
+        [
+            "Telegram Web ကို ဝင်ရောက်ပါ",
+            "Telegram Web ကို ဖွင့်ပြီး သင့်အကောင့်သို့ Login ဝင်ပါ။",
+            "images/1.png",
+            "အဆင့် 1: Telegram Web ကို ဝင်ရောက်ပါ"
+        ],
+        [
+            "Extension ကို ထည့်သွင်းပါ",
+            "Chrome Web Store မှ Ultimate Telegram Media Downloader extension ကို ထည့်သွင်းပါ။",
+            "images/2.png",
+            "အဆင့် 2: Extension ကို ထည့်သွင်းပါ"
+        ],
+        [
+            "Channel တစ်ခုကို ဖွင့်ပါ",
+            "Private သို့မဟုတ် Public Telegram channel တစ်ခုကို ဖွင့်ပါ။",
+            "images/3.png",
+            "အဆင့် 3: Channel တစ်ခုကို ဖွင့်ပါ"
+        ],
+        [
+            "Extension ကို ဖွင့်ပါ",
+            "Browser toolbar မှ Ultimate Telegram Media Downloader icon ကို နှိပ်ပါ။",
+            "images/4.png",
+            "အဆင့် 4: Extension ကို ဖွင့်ပါ"
+        ],
+        [
+            "Media ကို ရှာပါ",
+            "ဒေါင်းလုဒ်လုပ်လိုသော ဓာတ်ပုံ၊ ဗီဒီယို၊ ဖိုင် သို့မဟုတ် အခြား media များပါရှိသည့် chat သို့မဟုတ် channel ကို ရွေးပါ။",
+            "images/5.png",
+            "အဆင့် 5: Media ကို ရှာပါ"
+        ],
+        [
+            "Download panel ကို ဖွင့်ပါ",
+            "Extension မှ ပြသသော download panel ကို ဖွင့်ပြီး ရရှိနိုင်သော media များကို ကြည့်ရှုပါ။",
+            "images/6.png",
+            "အဆင့် 6: Download panel ကို ဖွင့်ပါ"
+        ],
+        [
+            "ဖိုင်များကို ရွေးပါ",
+            "ဒေါင်းလုဒ်လုပ်လိုသော media များကို ရွေးပါ သို့မဟုတ် ရရှိနိုင်သောဖိုင်များအားလုံးကို ရွေးပါ။",
+            "images/7.png",
+            "အဆင့် 7: ဖိုင်များကို ရွေးပါ"
+        ],
+        [
+            "အခမဲ့ Trial ကို စတင်ပါ",
+            "တစ်ရက်အတွင်း download 10 ခုအထိ အခမဲ့ စမ်းသုံးနိုင်ရန် free trial ကို စတင်ပါ။",
+            "images/8.png",
+            "အဆင့် 8: အခမဲ့ Trial ကို စတင်ပါ"
+        ],
+        [
+            "User icon ကို နှိပ်ပါ",
+            "အကောင့်နှင့် trial ဆိုင်ရာ ရွေးချယ်စရာများကို ကြည့်ရှုရန် user icon ကို နှိပ်ပါ။",
+            "images/9.png",
+            "အဆင့် 9: User icon ကို နှိပ်ပါ"
+        ],
+        [
+            "Start free trial ကို ရွေးပါ",
+            "အခမဲ့ စမ်းသုံးမှုကို စတင်ရန် Start free trial ကို နှိပ်ပါ။",
+            "images/10.png",
+            "အဆင့် 10: Start free trial ကို ရွေးပါ"
+        ],
+        [
+            "Email ကို ထည့်ပါ",
+            "သင့် email address ကို ထည့်သွင်းပြီး trial registration ကို ဆက်လက်လုပ်ဆောင်ပါ။",
+            "images/11.png",
+            "အဆင့် 11: Email ကို ထည့်ပါ"
+        ],
+        [
+            "Inbox ကို စစ်ဆေးပါ",
+            "Extension မှ ပေးပို့သော အတည်ပြု email ကို ရှာရန် သင့် email inbox ကို ဖွင့်ပါ။",
+            "images/12.png",
+            "အဆင့် 12: Inbox ကို စစ်ဆေးပါ"
+        ],
+        [
+            "အတည်ပြု Email ကို ဖွင့်ပါ",
+            "Extension Trial မှ ပေးပို့ထားသော confirmation email ကို ဖွင့်ပါ။",
+            "images/13.png",
+            "အဆင့် 13: အတည်ပြု Email ကို ဖွင့်ပါ"
+        ],
+        [
+            "Email ကို အတည်ပြုပါ",
+            "သင့် email address ကို အတည်ပြုရန် Confirm email ကို နှိပ်ပါ။",
+            "images/14.png",
+            "အဆင့် 14: Email ကို အတည်ပြုပါ"
+        ],
+        [
+            "Trial ကို အသက်သွင်းပါ",
+            "Email အတည်ပြုပြီးနောက် သင့် free trial ကို အသက်သွင်းထားကြောင်း သေချာစစ်ဆေးပါ။",
+            "images/15.png",
+            "အဆင့် 15: Trial ကို အသက်သွင်းပါ"
+        ],
+        [
+            "Telegram သို့ ပြန်သွားပါ",
+            "Telegram Web သို့ ပြန်သွားပြီး download လုပ်လိုသော chat သို့မဟုတ် channel ကို ဖွင့်ပါ။",
+            "images/16.png",
+            "အဆင့် 16: Telegram သို့ ပြန်သွားပါ"
+        ],
+        [
+            "ဖိုင်များကို ရွေးပြီး Download လုပ်ပါ",
+            "ဒေါင်းလုဒ်လုပ်လိုသော ဖိုင်များကို ရွေးပြီး download ခလုတ်ကို နှိပ်ပါ။",
+            "images/17.png",
+            "အဆင့် 17: ဖိုင်များကို ရွေးပြီး Download လုပ်ပါ"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "တစ်ပြိုင်နက် အများအပြား Download",
+            "Telegram media ဖိုင်များစွာကို တစ်ကြိမ်တည်း ဒေါင်းလုဒ်လုပ်ပါ။"
+        ],
+        [
+            "⏸️",
+            "Pause & Resume",
+            "လုပ်ဆောင်နေသော download များကို ခဏရပ်ပြီး နောက်မှ ပြန်လည်ဆက်လုပ်ပါ။"
+        ],
+        [
+            "📁",
+            "လအလိုက် စီစဉ်ခြင်း",
+            "ဒေါင်းလုဒ်လုပ်ထားသော media များကို လအလိုက် folder များအတွင်း စနစ်တကျ သိမ်းဆည်းပါ။"
+        ],
+        [
+            "🎥",
+            "Media အမျိုးအစားများစွာ",
+            "ဗီဒီယိုများ၊ ဓာတ်ပုံများ၊ ဖိုင်များ၊ audio နှင့် voice message များကို ဒေါင်းလုဒ်လုပ်ပါ။"
+        ],
+        [
+            "📊",
+            "Download Progress စောင့်ကြည့်ခြင်း",
+            "Download ပြုလုပ်နေစဉ် progress ကို အချိန်နှင့်တစ်ပြေးညီ ကြည့်ရှုပါ။"
+        ],
+        [
+            "🔄",
+            "မအောင်မြင်သော Download များကို ပြန်စမ်းခြင်း",
+            "Error ဖြစ်ပေါ်သော download တစ်ခုချင်းစီကို အလွယ်တကူ ပြန်လည်စမ်းကြည့်ပါ။"
+        ]
+    ]
+}

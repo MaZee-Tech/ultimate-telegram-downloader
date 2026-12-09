@@ -1,0 +1,160 @@
+{
+    "languageLabel": "Jazyk",
+    "installExtension": "Nainstalovat rozšíření",
+    "badge": "🚀 Průvodce rychlým spuštěním",
+    "heroTitle": "Stahujte soukromá média z Telegramu snadno",
+    "heroDescription": "Postupujte podle těchto jednoduchých kroků a používejte Ultimate Telegram Media Downloader ke stahování fotografií, videí, souborů, hlasových zpráv a dalšího obsahu ze soukromých i veřejných skupin a kanálů Telegramu na Web K",
+    "getStarted": "Začít",
+    "exploreFeatures": "Prozkoumat funkce",
+    "howItWorks": "JAK TO FUNGUJE",
+    "stepsTitle": "Začněte v několika jednoduchých krocích",
+    "stepsDescription": "Postupujte podle číslovaných pokynů a označení na jednotlivých snímcích obrazovky.",
+    "featuresEyebrow": "FUNKCE",
+    "featuresTitle": "Vše, co potřebujete ke stahování médií z Telegramu",
+    "helpEyebrow": "POTŘEBUJETE POMOC?",
+    "helpTitle": "Něco nefunguje?",
+    "helpDescription": "Podívejte se do FAQ nebo kontaktujte podporu a pomůžeme vám vše zprovoznit.",
+    "faq": "FAQ",
+    "contactSupport": "Kontaktovat podporu",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "Zásady ochrany osobních údajů",
+    "support": "Podpora",
+    "meta": "Zjistěte, jak používat Ultimate Telegram Media Downloader ke stahování fotografií, videí, souborů a dalšího obsahu z Telegram Web.",
+    "title": "Ultimate Telegram Media Downloader - Jak používat",
+    "steps": [
+        [
+            "Navštivte Telegram Web",
+            "Otevřete Telegram Web na web.telegram.org/k/ a přihlaste se ke svému účtu Telegram.",
+            "images/1.png",
+            "Krok 1: Navštivte Telegram Web"
+        ],
+        [
+            "Připněte rozšíření",
+            "Klikněte na ikonu Rozšíření v Chromu, najděte Ultimate Telegram Media Downloader a kliknutím na ikonu špendlíku jej připněte pro snadný přístup.",
+            "images/2.png",
+            "Krok 2: Připněte rozšíření"
+        ],
+        [
+            "Otevřete kanál",
+            "Otevřete libovolný soukromý nebo veřejný kanál Telegramu obsahující média, která chcete stáhnout.",
+            "images/3.png",
+            "Krok 3: Otevřete soukromý nebo veřejný kanál"
+        ],
+        [
+            "Otevřete downloader",
+            "Kliknutím na tlačítko Ultimate Telegram Downloader v liště Telegram Web otevřete downloader.",
+            "images/4.png",
+            "Krok 4: Otevřete downloader"
+        ],
+        [
+            "Vyberte, co chcete prohledat",
+            "Na kartě Scanner klikněte na rozbalovací nabídku typu médií a vyberte, co chcete najít.",
+            "images/5.png",
+            "Krok 5: Vyberte, co chcete stáhnout"
+        ],
+        [
+            "Vyberte typ médií",
+            "Vyberte možnost z rozbalovací nabídky. Média zahrnují fotografie a videa, zatímco Soubory a Příběhy jsou dostupné jako samostatné možnosti.",
+            "images/6.png",
+            "Krok 6: Vyberte typ médií"
+        ],
+        [
+            "Spusťte skenování",
+            "Kliknutím na Scan for files začněte hledat vybrané položky v kanálu.",
+            "images/7.png",
+            "Krok 7: Spusťte skenování"
+        ],
+        [
+            "Spusťte bezplatnou zkušební verzi",
+            "Před stahováním se musíte zaregistrovat a spustit bezplatnou zkušební verzi. Zde zobrazená zkušební verze umožňuje až 10 stažení během 1 dne.",
+            "images/8.png",
+            "Krok 8: Spusťte bezplatnou zkušební verzi"
+        ],
+        [
+            "Otevřete přístup k účtu",
+            "Kliknutím na ikonu uživatele v horní části downloaderu otevřete obrazovku přístupu k účtu.",
+            "images/9.png",
+            "Krok 9: Klikněte na ikonu uživatele"
+        ],
+        [
+            "Klikněte na Start free trial",
+            "Na obrazovce Account access klikněte na Start free trial a zahajte registraci.",
+            "images/10.png",
+            "Krok 10: Spusťte bezplatnou zkušební verzi"
+        ],
+        [
+            "Zadejte svůj e-mail",
+            "Zadejte e-mailovou adresu, ke které máte přístup, a poté klikněte na Start trial.",
+            "images/11.png",
+            "Krok 11: Zadejte e-mail a spusťte zkušební verzi"
+        ],
+        [
+            "Zkontrolujte doručenou poštu",
+            "Na zadanou e-mailovou adresu bude odeslán potvrzovací e-mail. Otevřete svou doručenou poštu a vyhledejte jej.",
+            "images/12.png",
+            "Krok 12: Zkontrolujte svou e-mailovou schránku"
+        ],
+        [
+            "Otevřete potvrzovací e-mail",
+            "Najděte potvrzovací e-mail ke zkušební verzi od Extension Trial a otevřete jej.",
+            "images/13.png",
+            "Krok 13: Otevřete potvrzovací e-mail"
+        ],
+        [
+            "Potvrďte svůj e-mail",
+            "V e-mailu klikněte na tlačítko Confirm email a aktivujte svou bezplatnou zkušební verzi.",
+            "images/14.png",
+            "Krok 14: Potvrďte svůj e-mail"
+        ],
+        [
+            "Zkušební verze potvrzena",
+            "Jakmile potvrzovací stránka zobrazí, že je vaše bezplatná zkušební verze aktivní, můžete pokračovat.",
+            "images/15.png",
+            "Krok 15: Bezplatná zkušební verze potvrzena"
+        ],
+        [
+            "Vraťte se do downloaderu",
+            "Vraťte se na kartu Telegram Web. Váš účet je nyní vytvořen a zkušební verze je aktivní.",
+            "images/16.png",
+            "Krok 16: Vraťte se na Telegram Web"
+        ],
+        [
+            "Vyberte soubory a stáhněte je",
+            "Vyberte soubory, které chcete uložit, a poté kliknutím na tlačítko Download spusťte jejich stahování.",
+            "images/17.png",
+            "Krok 17: Vyberte soubory a spusťte stahování"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "Hromadné stahování",
+            "Stahujte více mediálních souborů z Telegramu najednou."
+        ],
+        [
+            "⏸️",
+            "Pozastavení a obnovení",
+            "Pozastavte aktivní stahování a pokračujte v něm později."
+        ],
+        [
+            "📁",
+            "Organizace podle měsíců",
+            "Udržujte stažená média uspořádaná ve složkách podle měsíců."
+        ],
+        [
+            "🎥",
+            "Více typů médií",
+            "Stahujte videa, fotografie, soubory, zvukové a hlasové zprávy."
+        ],
+        [
+            "📊",
+            "Sledování průběhu",
+            "Sledujte průběh stahování v reálném čase."
+        ],
+        [
+            "🔄",
+            "Opakování neúspěšných stahování",
+            "Rychle zopakujte jednotlivá stahování, při kterých došlo k chybě."
+        ]
+    ]
+}

@@ -1,0 +1,160 @@
+{
+    "languageLabel": "Language",
+    "installExtension": "Install Extension",
+    "badge": "🚀 Quick Start Guide",
+    "heroTitle": "Download Private Telegram media with ease",
+    "heroDescription": "Follow these simple steps to use Ultimate Telegram Media Downloader to download photos, videos, files, voice messages and more from Private and Public Telegram groups and channels on Web K",
+    "getStarted": "Get Started",
+    "exploreFeatures": "Explore Features",
+    "howItWorks": "HOW IT WORKS",
+    "stepsTitle": "Get started in a few simple steps",
+    "stepsDescription": "Follow the numbered instructions and the markings in each screenshot.",
+    "featuresEyebrow": "FEATURES",
+    "featuresTitle": "Everything you need to download Telegram media",
+    "helpEyebrow": "NEED HELP?",
+    "helpTitle": "Something not working?",
+    "helpDescription": "Check the FAQ or contact support and we'll help you get things working.",
+    "faq": "FAQ",
+    "contactSupport": "Contact Support",
+    "copyright": "© 2026 Ultimate Telegram Media Downloader",
+    "privacy": "Privacy Policy",
+    "support": "Support",
+    "meta": "Learn how to use Ultimate Telegram Media Downloader to download photos, videos, files and more from Telegram Web.",
+    "title": "Ultimate Telegram Media Downloader - How to Use",
+    "steps": [
+        [
+            "Visit Telegram Web",
+            "Open Telegram Web at web.telegram.org/k/ and sign in to your Telegram account.",
+            "images/1.png",
+            "Step 1: Visit Telegram Web"
+        ],
+        [
+            "Pin the extension",
+            "Click the Extensions icon in Chrome, find Ultimate Telegram Media Downloader, and click the pin icon so it is easy to access.",
+            "images/2.png",
+            "Step 2: Pin the extension"
+        ],
+        [
+            "Open a channel",
+            "Open any private or public Telegram channel containing the media you want to download.",
+            "images/3.png",
+            "Step 3: Open a private or public channel"
+        ],
+        [
+            "Open the downloader",
+            "Click the Ultimate Telegram Downloader button in the Telegram Web toolbar to open the downloader.",
+            "images/4.png",
+            "Step 4: Open the downloader"
+        ],
+        [
+            "Choose what to scan",
+            "In the Scanner tab, click the media-type dropdown to choose what you want to find.",
+            "images/5.png",
+            "Step 5: Select what to download"
+        ],
+        [
+            "Choose a media type",
+            "Select an option from the dropdown. Media includes photos and videos, while Files and Stories are available as separate options.",
+            "images/6.png",
+            "Step 6: Choose a media type"
+        ],
+        [
+            "Start the scan",
+            "Click Scan for files to start finding the selected items in the channel.",
+            "images/7.png",
+            "Step 7: Start scanning"
+        ],
+        [
+            "Start your free trial",
+            "Before downloading, you need to register and start the free trial. The trial shown here allows up to 10 downloads for 1 day.",
+            "images/8.png",
+            "Step 8: Start the free trial"
+        ],
+        [
+            "Open account access",
+            "Click the user icon at the top of the downloader to open the account access screen.",
+            "images/9.png",
+            "Step 9: Click the user icon"
+        ],
+        [
+            "Click Start free trial",
+            "On the Account access screen, click Start free trial to begin registration.",
+            "images/10.png",
+            "Step 10: Start the free trial"
+        ],
+        [
+            "Enter your email",
+            "Enter an email address that you can access, then click Start trial.",
+            "images/11.png",
+            "Step 11: Enter your email and start the trial"
+        ],
+        [
+            "Check your inbox",
+            "A confirmation email will be sent to the email address you entered. Open your email inbox and look for it.",
+            "images/12.png",
+            "Step 12: Check your email inbox"
+        ],
+        [
+            "Open the confirmation email",
+            "Find the trial confirmation email from Extension Trial and open it.",
+            "images/13.png",
+            "Step 13: Open the confirmation email"
+        ],
+        [
+            "Confirm your email",
+            "Click the Confirm email button in the message to activate your free trial.",
+            "images/14.png",
+            "Step 14: Confirm your email"
+        ],
+        [
+            "Trial confirmed",
+            "Once the confirmation page says your free trial is active, you are ready to continue.",
+            "images/15.png",
+            "Step 15: Free trial confirmed"
+        ],
+        [
+            "Return to the downloader",
+            "Go back to the Telegram Web tab. Your account is now created and your trial is active.",
+            "images/16.png",
+            "Step 16: Return to Telegram Web"
+        ],
+        [
+            "Select files and download",
+            "Select the files you want to save, then click the Download button to start downloading them.",
+            "images/17.png",
+            "Step 17: Select files and start downloading"
+        ]
+    ],
+    "features": [
+        [
+            "⚡",
+            "Bulk downloads",
+            "Download multiple Telegram media files at once."
+        ],
+        [
+            "⏸️",
+            "Pause & resume",
+            "Pause active downloads and continue them later."
+        ],
+        [
+            "📁",
+            "Organize by month",
+            "Keep downloaded media organized in monthly folders."
+        ],
+        [
+            "🎥",
+            "Multiple media types",
+            "Download videos, photos, files, audio and voice messages."
+        ],
+        [
+            "📊",
+            "Progress tracking",
+            "See the progress of your downloads as they happen."
+        ],
+        [
+            "🔄",
+            "Retry failed downloads",
+            "Quickly retry individual downloads that encounter an error."
+        ]
+    ]
+}
